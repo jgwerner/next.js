@@ -1,13 +1,13 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "type-check": "tsc",
-    "build-worker": "tsc --build temporal/src/worker/tsconfig.json",
-    "build-worker.watch": "tsc --build --watch temporal/src/worker/tsconfig.json",
-    "start-worker": "nodemon -w temporal/lib/ -x 'node temporal/lib/worker || (sleep 5; touch temporal/lib/worker/index.js)'"
+    "build-worker": "node init && tsc --build temporal/src/worker/tsconfig.json",
+    "build-worker.watch": "node init && tsc --build --watch temporal/src/worker/tsconfig.json",
+    "start-worker": "node init && nodemon -w temporal/lib/ -x 'node temporal/lib/worker || (sleep 5; touch temporal/lib/worker/index.js)'"
   },
   "dependencies": {
     "next": "latest",
