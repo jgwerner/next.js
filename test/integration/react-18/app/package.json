@@ -1,9 +1,9 @@
 {
   "scripts": {
     "next": "node -r ../test/require-hook.js ../../../../packages/next/dist/bin/next",
-    "dev": "yarn next dev",
-    "build": "yarn next build",
-    "start": "yarn next start"
+    "dev": "node init && yarn next dev",
+    "build": "node init && yarn next build",
+    "start": "node init && yarn next start"
   },
   "dependencies": {
     "react": "*",
