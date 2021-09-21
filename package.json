@@ -6,9 +6,9 @@
   ],
   "scripts": {
     "clean": "yarn lerna clean -y && yarn lerna bootstrap && yarn lerna exec 'rm -rf ./dist'",
-    "build": "yarn prepublish",
+    "build": "node init && yarn prepublish",
     "lerna": "lerna",
-    "dev": "lerna run dev --stream --parallel",
+    "dev": "node init && lerna run dev --stream --parallel",
     "dev2": "while true; do yarn --check-files && yarn dev; done",
     "test-types": "yarn tsc",
     "test-unit": "yarn jest test/unit/",
