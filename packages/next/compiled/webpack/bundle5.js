@@ -146678,19 +146678,19 @@ module.exports = require("inspector");;
 
 /***/ }),
 
-/***/ 56052:
-/***/ (function(module) {
-
-"use strict";
-module.exports = require("next/dist/build/webpack/plugins/terser-webpack-plugin");;
-
-/***/ }),
-
 /***/ 32282:
 /***/ (function(module) {
 
 "use strict";
 module.exports = require("module");;
+
+/***/ }),
+
+/***/ 56052:
+/***/ (function(module) {
+
+"use strict";
+module.exports = require("next/dist/build/webpack/plugins/terser-webpack-plugin");;
 
 /***/ }),
 
